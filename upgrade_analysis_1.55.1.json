@@ -1,0 +1,1464 @@
+{
+  "A": [
+    {
+      "old": "`Stop`",
+      "new": "`停止`",
+      "count": 2
+    },
+    {
+      "old": "`Copy`",
+      "new": "`复制`",
+      "count": 5
+    },
+    {
+      "old": "`Copied`",
+      "new": "`已复制`",
+      "count": 7
+    },
+    {
+      "old": "`Searched tabs`",
+      "new": "`已搜索标签页`",
+      "count": 1
+    },
+    {
+      "old": "`Checked availability`",
+      "new": "`已检查空闲时间`",
+      "count": 1
+    },
+    {
+      "old": "`Checking availability`",
+      "new": "`正在检查空闲时间`",
+      "count": 1
+    },
+    {
+      "old": "`Calculating`",
+      "new": "`正在计算`",
+      "count": 1
+    },
+    {
+      "old": "`Looking up person`",
+      "new": "`正在查找联系人`",
+      "count": 1
+    },
+    {
+      "old": "`Finding recent people`",
+      "new": "`正在查找最近联系人`",
+      "count": 1
+    },
+    {
+      "old": "`Creating artifact`",
+      "new": "`正在创建作品`",
+      "count": 1
+    },
+    {
+      "old": "`Searched the web`",
+      "new": "`已搜索网页`",
+      "count": 2
+    },
+    {
+      "old": "`Searching the web`",
+      "new": "`正在搜索网页`",
+      "count": 1
+    },
+    {
+      "old": "`Show less`",
+      "new": "`收起`",
+      "count": 1
+    },
+    {
+      "old": ">Cancel<",
+      "new": ">取消<",
+      "count": 2
+    },
+    {
+      "old": ">Sources<",
+      "new": ">来源<",
+      "count": 1
+    },
+    {
+      "old": "`Web page`",
+      "new": "`网页`",
+      "count": 2
+    },
+    {
+      "old": "`Report Error`",
+      "new": "`报告错误`",
+      "count": 1
+    },
+    {
+      "old": "`Try Again`",
+      "new": "`重试`",
+      "count": 1
+    },
+    {
+      "old": "`Send Message Again`",
+      "new": "`重新发送消息`",
+      "count": 1
+    },
+    {
+      "old": "`Retry Without Attachment`",
+      "new": "`移除附件后重试`",
+      "count": 1
+    },
+    {
+      "old": "`New Chat`",
+      "new": "`新建对话`",
+      "count": 1
+    },
+    {
+      "old": "`Edit Message`",
+      "new": "`编辑消息`",
+      "count": 1
+    },
+    {
+      "old": "`Contact Support`",
+      "new": "`联系支持`",
+      "count": 1
+    },
+    {
+      "old": "`Something went wrong.`",
+      "new": "`出现了问题。`",
+      "count": 1
+    },
+    {
+      "old": "`Show details`",
+      "new": "`显示详情`",
+      "count": 1
+    },
+    {
+      "old": "`Hide details`",
+      "new": "`隐藏详情`",
+      "count": 1
+    },
+    {
+      "old": ">Send<",
+      "new": ">发送<",
+      "count": 1
+    },
+    {
+      "old": "`Copy`",
+      "new": "`复制`",
+      "count": 5
+    },
+    {
+      "old": "`Copied`",
+      "new": "`已复制`",
+      "count": 7
+    },
+    {
+      "old": "`Searched tabs`",
+      "new": "`已搜索标签页`",
+      "count": 1
+    },
+    {
+      "old": "`Checked availability`",
+      "new": "`已检查空闲时间`",
+      "count": 1
+    },
+    {
+      "old": "`Checking availability`",
+      "new": "`正在检查空闲时间`",
+      "count": 1
+    },
+    {
+      "old": "`Calculating`",
+      "new": "`正在计算`",
+      "count": 1
+    },
+    {
+      "old": "`Looking up person`",
+      "new": "`正在查找联系人`",
+      "count": 1
+    },
+    {
+      "old": "`Finding recent people`",
+      "new": "`正在查找最近联系人`",
+      "count": 1
+    },
+    {
+      "old": "`Creating artifact`",
+      "new": "`正在创建作品`",
+      "count": 1
+    },
+    {
+      "old": "`Searched the web`",
+      "new": "`已搜索网页`",
+      "count": 2
+    },
+    {
+      "old": "`Searching the web`",
+      "new": "`正在搜索网页`",
+      "count": 1
+    },
+    {
+      "old": "`Web page`",
+      "new": "`网页`",
+      "count": 2
+    },
+    {
+      "old": "`Slack member`",
+      "new": "`Slack 成员`",
+      "count": 1
+    },
+    {
+      "old": "`Search Google`",
+      "new": "`搜索 Google`",
+      "count": 2
+    },
+    {
+      "old": "`Searching Notion`",
+      "new": "`正在搜索 Notion`",
+      "count": 2
+    },
+    {
+      "old": "`Searched Notion`",
+      "new": "`已搜索 Notion`",
+      "count": 2
+    },
+    {
+      "old": "`Fetching Notion page`",
+      "new": "`正在读取 Notion 页面`",
+      "count": 1
+    },
+    {
+      "old": "`Fetched Notion page`",
+      "new": "`已读取 Notion 页面`",
+      "count": 1
+    },
+    {
+      "old": "`Fetch Page`",
+      "new": "`读取页面`",
+      "count": 1
+    },
+    {
+      "old": "`Creating Notion pages`",
+      "new": "`正在创建 Notion 页面`",
+      "count": 1
+    },
+    {
+      "old": "`Created Notion pages`",
+      "new": "`已创建 Notion 页面`",
+      "count": 1
+    },
+    {
+      "old": "`Create Pages`",
+      "new": "`创建页面`",
+      "count": 1
+    },
+    {
+      "old": "`Updating Notion page`",
+      "new": "`正在更新 Notion 页面`",
+      "count": 1
+    },
+    {
+      "old": "`Updated Notion page`",
+      "new": "`已更新 Notion 页面`",
+      "count": 1
+    },
+    {
+      "old": "`Update Page`",
+      "new": "`更新页面`",
+      "count": 1
+    },
+    {
+      "old": "`Duplicating Notion page`",
+      "new": "`正在复制 Notion 页面`",
+      "count": 1
+    },
+    {
+      "old": "`Duplicated Notion page`",
+      "new": "`已复制 Notion 页面`",
+      "count": 1
+    },
+    {
+      "old": "`Duplicate Page`",
+      "new": "`复制页面`",
+      "count": 1
+    },
+    {
+      "old": "`Creating Notion database`",
+      "new": "`正在创建 Notion 数据库`",
+      "count": 1
+    },
+    {
+      "old": "`Created Notion database`",
+      "new": "`已创建 Notion 数据库`",
+      "count": 1
+    },
+    {
+      "old": "`Create Database`",
+      "new": "`创建数据库`",
+      "count": 1
+    },
+    {
+      "old": "`Updating Notion data source`",
+      "new": "`正在更新 Notion 数据源`",
+      "count": 1
+    },
+    {
+      "old": "`Updated Notion data source`",
+      "new": "`已更新 Notion 数据源`",
+      "count": 1
+    },
+    {
+      "old": "`Update Data Source`",
+      "new": "`更新数据源`",
+      "count": 1
+    },
+    {
+      "old": "`Adding Notion comment`",
+      "new": "`正在添加 Notion 评论`",
+      "count": 1
+    },
+    {
+      "old": "`Added Notion comment`",
+      "new": "`已添加 Notion 评论`",
+      "count": 1
+    },
+    {
+      "old": "`Add Comment`",
+      "new": "`添加评论`",
+      "count": 1
+    },
+    {
+      "old": "`Getting Notion comments`",
+      "new": "`正在读取 Notion 评论`",
+      "count": 1
+    },
+    {
+      "old": "`Got Notion comments`",
+      "new": "`已读取 Notion 评论`",
+      "count": 1
+    },
+    {
+      "old": "`Get Comments`",
+      "new": "`读取评论`",
+      "count": 1
+    },
+    {
+      "old": "`Getting Notion teams`",
+      "new": "`正在读取 Notion 团队`",
+      "count": 1
+    },
+    {
+      "old": "`Got Notion teams`",
+      "new": "`已读取 Notion 团队`",
+      "count": 1
+    },
+    {
+      "old": "`Get Teams`",
+      "new": "`读取团队`",
+      "count": 1
+    },
+    {
+      "old": "`Getting Notion users`",
+      "new": "`正在读取 Notion 用户`",
+      "count": 1
+    },
+    {
+      "old": "`Got Notion users`",
+      "new": "`已读取 Notion 用户`",
+      "count": 1
+    },
+    {
+      "old": "`Get Users`",
+      "new": "`读取用户`",
+      "count": 1
+    },
+    {
+      "old": "`Moving Notion pages`",
+      "new": "`正在移动 Notion 页面`",
+      "count": 1
+    },
+    {
+      "old": "`Moved Notion pages`",
+      "new": "`已移动 Notion 页面`",
+      "count": 1
+    },
+    {
+      "old": "`Move Pages`",
+      "new": "`移动页面`",
+      "count": 1
+    },
+    {
+      "old": "`Allowed action`",
+      "new": "`已允许操作`",
+      "count": 1
+    },
+    {
+      "old": "`Always-allowed action`",
+      "new": "`已始终允许此操作`",
+      "count": 1
+    },
+    {
+      "old": "`Denied action`",
+      "new": "`已拒绝操作`",
+      "count": 1
+    },
+    {
+      "old": "`Reading tabs`",
+      "new": "`正在读取标签页`",
+      "count": 1
+    },
+    {
+      "old": "`Read tabs`",
+      "new": "`已读取标签页`",
+      "count": 1
+    },
+    {
+      "old": "`Opening tabs`",
+      "new": "`正在打开标签页`",
+      "count": 1
+    },
+    {
+      "old": "`Opened tabs`",
+      "new": "`已打开标签页`",
+      "count": 1
+    },
+    {
+      "old": "`Closing tabs`",
+      "new": "`正在关闭标签页`",
+      "count": 1
+    },
+    {
+      "old": "`Closed tabs`",
+      "new": "`已关闭标签页`",
+      "count": 1
+    },
+    {
+      "old": "`Working with tabs`",
+      "new": "`正在处理标签页`",
+      "count": 1
+    },
+    {
+      "old": "`Using language model`",
+      "new": "`正在调用语言模型`",
+      "count": 1
+    },
+    {
+      "old": "`Checking calendar`",
+      "new": "`正在检查日历`",
+      "count": 1
+    },
+    {
+      "old": "`Checked calendar`",
+      "new": "`已检查日历`",
+      "count": 1
+    },
+    {
+      "old": "`Reading calendar`",
+      "new": "`正在读取日历`",
+      "count": 1
+    },
+    {
+      "old": "`Read calendar`",
+      "new": "`已读取日历`",
+      "count": 1
+    },
+    {
+      "old": "`Searching email`",
+      "new": "`正在搜索邮件`",
+      "count": 1
+    },
+    {
+      "old": "`Searched email`",
+      "new": "`已搜索邮件`",
+      "count": 1
+    },
+    {
+      "old": "`Searching Slack`",
+      "new": "`正在搜索 Slack`",
+      "count": 1
+    },
+    {
+      "old": "`Searched Slack`",
+      "new": "`已搜索 Slack`",
+      "count": 1
+    },
+    {
+      "old": "`Searching Google Drive`",
+      "new": "`正在搜索 Google Drive`",
+      "count": 1
+    },
+    {
+      "old": "`Searched Google Drive`",
+      "new": "`已搜索 Google Drive`",
+      "count": 1
+    },
+    {
+      "old": "`Searching SharePoint`",
+      "new": "`正在搜索 SharePoint`",
+      "count": 1
+    },
+    {
+      "old": "`Searched SharePoint`",
+      "new": "`已搜索 SharePoint`",
+      "count": 1
+    },
+    {
+      "old": "`Searching Figma`",
+      "new": "`正在搜索 Figma`",
+      "count": 1
+    },
+    {
+      "old": "`Searched Figma`",
+      "new": "`已搜索 Figma`",
+      "count": 1
+    },
+    {
+      "old": "`Searching Canva`",
+      "new": "`正在搜索 Canva`",
+      "count": 1
+    },
+    {
+      "old": "`Searched Canva`",
+      "new": "`已搜索 Canva`",
+      "count": 1
+    },
+    {
+      "old": "`Using Salesforce`",
+      "new": "`正在使用 Salesforce`",
+      "count": 1
+    },
+    {
+      "old": "`Used Salesforce`",
+      "new": "`已使用 Salesforce`",
+      "count": 1
+    },
+    {
+      "old": "`Reading web pages`",
+      "new": "`正在读取网页`",
+      "count": 1
+    },
+    {
+      "old": "`Read web pages`",
+      "new": "`已读取网页`",
+      "count": 1
+    },
+    {
+      "old": "`Filling in`",
+      "new": "`正在填写`",
+      "count": 1
+    },
+    {
+      "old": "`Reading saved results`",
+      "new": "`正在读取已保存的结果`",
+      "count": 1
+    },
+    {
+      "old": "`Read saved results`",
+      "new": "`已读取已保存的结果`",
+      "count": 1
+    },
+    {
+      "old": "`Asking a question`",
+      "new": "`正在提问`",
+      "count": 1
+    },
+    {
+      "old": "`Asked a question`",
+      "new": "`已提问`",
+      "count": 1
+    },
+    {
+      "old": "`Gathered context`",
+      "new": "`已收集相关信息`",
+      "count": 1
+    },
+    {
+      "old": "`Copy was not confirmed`",
+      "new": "`未能确认复制成功`",
+      "count": 1
+    },
+    {
+      "old": "`Collapse message`",
+      "new": "`折叠消息`",
+      "count": 1
+    },
+    {
+      "old": "`Expand message`",
+      "new": "`展开消息`",
+      "count": 1
+    },
+    {
+      "old": "<html lang=\"en\">",
+      "new": "<html lang=\"zh-CN\">",
+      "count": 3
+    },
+    {
+      "old": "`Search Google`",
+      "new": "`搜索 Google`",
+      "count": 2
+    }
+  ],
+  "B": [
+    {
+      "old": "`Send`",
+      "new": "`发送`",
+      "exp": 3,
+      "got": 215,
+      "located": [
+        [
+          "background.js",
+          13,
+          "Send"
+        ],
+        [
+          "app/immutable/nodes/4.BdEmGkhD.js",
+          6,
+          "Send"
+        ],
+        [
+          "app/immutable/entry/app.Dn7ZSc5R.js",
+          18,
+          "Send"
+        ],
+        [
+          "app/immutable/chunks/CdD2_EOh.js",
+          24,
+          "Send"
+        ],
+        [
+          "app/immutable/chunks/CyfzQkI3.js",
+          1,
+          "Send"
+        ],
+        [
+          "app/immutable/chunks/DkDKCdkF.js",
+          2,
+          "Send"
+        ],
+        [
+          "background.js",
+          61,
+          "send"
+        ],
+        [
+          "app/immutable/nodes/5.9qXjum0y.js",
+          5,
+          "send"
+        ],
+        [
+          "app/immutable/nodes/4.BdEmGkhD.js",
+          13,
+          "send"
+        ],
+        [
+          "app/immutable/nodes/3.YpkS0Soz.js",
+          1,
+          "send"
+        ],
+        [
+          "app/immutable/entry/app.Dn7ZSc5R.js",
+          36,
+          "send"
+        ],
+        [
+          "app/immutable/chunks/DhXeNlWc.js",
+          3,
+          "send"
+        ],
+        [
+          "app/immutable/chunks/CdD2_EOh.js",
+          29,
+          "send"
+        ],
+        [
+          "app/immutable/chunks/t-kBc5pj.js",
+          1,
+          "send"
+        ],
+        [
+          "app/immutable/assets/4.Diw_TXEN.css",
+          2,
+          "send"
+        ]
+      ]
+    },
+    {
+      "old": "`Save`",
+      "new": "`保存`",
+      "exp": 1,
+      "got": 72,
+      "located": [
+        [
+          "app/immutable/chunks/CdD2_EOh.js",
+          17,
+          "Save"
+        ],
+        [
+          "background.js",
+          2,
+          "save"
+        ],
+        [
+          "app/immutable/nodes/5.9qXjum0y.js",
+          6,
+          "save"
+        ],
+        [
+          "app/immutable/nodes/4.BdEmGkhD.js",
+          20,
+          "save"
+        ],
+        [
+          "app/immutable/chunks/CdD2_EOh.js",
+          5,
+          "save"
+        ],
+        [
+          "app/immutable/chunks/CB-wvPHE.js",
+          3,
+          "save"
+        ],
+        [
+          "app/immutable/chunks/DBZ7gNX8.js",
+          1,
+          "save"
+        ],
+        [
+          "app/immutable/chunks/CSKSodPl.js",
+          3,
+          "save"
+        ],
+        [
+          "app/immutable/chunks/t-kBc5pj.js",
+          5,
+          "save"
+        ],
+        [
+          "app/immutable/chunks/Dic2qDnk.js",
+          9,
+          "save"
+        ],
+        [
+          "app/immutable/chunks/DO51Aa5r2.js",
+          1,
+          "save"
+        ]
+      ]
+    },
+    {
+      "old": "`Calculated`",
+      "new": "`已计算`",
+      "exp": 1,
+      "got": 156,
+      "located": [
+        [
+          "app/immutable/chunks/DO51Aa5r2.js",
+          1,
+          "Calculated"
+        ],
+        [
+          "app/immutable/chunks/Dic2qDnk.js",
+          3,
+          "calculated"
+        ],
+        [
+          "app/immutable/chunks/DO51Aa5r2.js",
+          152,
+          "calculated"
+        ]
+      ]
+    },
+    {
+      "old": "`Thinking`",
+      "new": "`正在思考`",
+      "exp": 1,
+      "got": 72,
+      "located": [
+        [
+          "app/immutable/nodes/4.BdEmGkhD.js",
+          2,
+          "Thinking"
+        ],
+        [
+          "app/immutable/chunks/CB-wvPHE.js",
+          1,
+          "Thinking"
+        ],
+        [
+          "app/immutable/nodes/4.BdEmGkhD.js",
+          36,
+          "thinking"
+        ],
+        [
+          "app/immutable/chunks/CB-wvPHE.js",
+          1,
+          "thinking"
+        ],
+        [
+          "app/immutable/assets/4.Diw_TXEN.css",
+          29,
+          "thinking"
+        ],
+        [
+          "app/immutable/assets/0.Crjtp9Ln.css",
+          3,
+          "thinking"
+        ]
+      ]
+    },
+    {
+      "old": "`Thinking`",
+      "new": "`正在思考`",
+      "exp": 1,
+      "got": 72,
+      "located": [
+        [
+          "app/immutable/nodes/4.BdEmGkhD.js",
+          2,
+          "Thinking"
+        ],
+        [
+          "app/immutable/chunks/CB-wvPHE.js",
+          1,
+          "Thinking"
+        ],
+        [
+          "app/immutable/nodes/4.BdEmGkhD.js",
+          36,
+          "thinking"
+        ],
+        [
+          "app/immutable/chunks/CB-wvPHE.js",
+          1,
+          "thinking"
+        ],
+        [
+          "app/immutable/assets/4.Diw_TXEN.css",
+          29,
+          "thinking"
+        ],
+        [
+          "app/immutable/assets/0.Crjtp9Ln.css",
+          3,
+          "thinking"
+        ]
+      ]
+    }
+  ],
+  "C_gone": [
+    {
+      "old": "`Stop response`",
+      "new": "`停止回答`",
+      "exp": 1
+    },
+    {
+      "old": "`Couldn’t send message`",
+      "new": "`无法发送消息`",
+      "exp": 2
+    },
+    {
+      "old": "`Saving…`",
+      "new": "`正在保存…`",
+      "exp": 1
+    },
+    {
+      "old": "`Copy message`",
+      "new": "`复制消息`",
+      "exp": 1
+    },
+    {
+      "old": "`Searching tabs`",
+      "new": "`正在搜索标签页`",
+      "exp": 2
+    },
+    {
+      "old": "`Searched calendar`",
+      "new": "`已搜索日历`",
+      "exp": 1
+    },
+    {
+      "old": "`Searching calendar`",
+      "new": "`正在搜索日历`",
+      "exp": 1
+    },
+    {
+      "old": "`Analyzed content`",
+      "new": "`已分析内容`",
+      "exp": 1
+    },
+    {
+      "old": "`Analyzing content`",
+      "new": "`正在分析内容`",
+      "exp": 1
+    },
+    {
+      "old": "`Looked up person`",
+      "new": "`已查找联系人`",
+      "exp": 1
+    },
+    {
+      "old": "`Found recent people`",
+      "new": "`已找到最近联系人`",
+      "exp": 1
+    },
+    {
+      "old": "`Read web results`",
+      "new": "`已读取网页结果`",
+      "exp": 1
+    },
+    {
+      "old": "`Reading web results`",
+      "new": "`正在读取网页结果`",
+      "exp": 1
+    },
+    {
+      "old": "`Filled in form`",
+      "new": "`已填写表单`",
+      "exp": 1
+    },
+    {
+      "old": "`Filling in form`",
+      "new": "`正在填写表单`",
+      "exp": 1
+    },
+    {
+      "old": "`Created artifact`",
+      "new": "`已创建作品`",
+      "exp": 1
+    },
+    {
+      "old": "`Read Notion page`",
+      "new": "`已读取 Notion 页面`",
+      "exp": 1
+    },
+    {
+      "old": "`Reading Notion page`",
+      "new": "`正在读取 Notion 页面`",
+      "exp": 1
+    },
+    {
+      "old": "`Gathered context from the web`",
+      "new": "`已收集网页信息`",
+      "exp": 1
+    },
+    {
+      "old": "`Gathering context from the web`",
+      "new": "`正在收集网页信息`",
+      "exp": 1
+    },
+    {
+      "old": "`Searched memory`",
+      "new": "`已搜索记忆`",
+      "exp": 1
+    },
+    {
+      "old": "`Searching memory`",
+      "new": "`正在搜索记忆`",
+      "exp": 1
+    },
+    {
+      "old": "`Read attachments`",
+      "new": "`已读取附件`",
+      "exp": 1
+    },
+    {
+      "old": "`Reading attachments`",
+      "new": "`正在读取附件`",
+      "exp": 1
+    },
+    {
+      "old": "`Searched multiple apps`",
+      "new": "`已搜索多个应用`",
+      "exp": 1
+    },
+    {
+      "old": "`Searching multiple apps`",
+      "new": "`正在搜索多个应用`",
+      "exp": 1
+    },
+    {
+      "old": "`Searched multiple sources`",
+      "new": "`已搜索多个来源`",
+      "exp": 1
+    },
+    {
+      "old": "`Searching multiple sources`",
+      "new": "`正在搜索多个来源`",
+      "exp": 1
+    },
+    {
+      "old": "`Gathered context from multiple apps`",
+      "new": "`已收集多个应用的信息`",
+      "exp": 1
+    },
+    {
+      "old": "`Gathering context from multiple apps`",
+      "new": "`正在收集多个应用的信息`",
+      "exp": 1
+    },
+    {
+      "old": "`Gathered context from multiple sources`",
+      "new": "`已收集多个来源的信息`",
+      "exp": 1
+    },
+    {
+      "old": "`Gathering context from multiple sources`",
+      "new": "`正在收集多个来源的信息`",
+      "exp": 1
+    },
+    {
+      "old": "`Worked with files`",
+      "new": "`已处理文件`",
+      "exp": 1
+    },
+    {
+      "old": "`Working with files`",
+      "new": "`正在处理文件`",
+      "exp": 1
+    },
+    {
+      "old": "`Used multiple apps`",
+      "new": "`已使用多个应用`",
+      "exp": 1
+    },
+    {
+      "old": "`Using multiple apps`",
+      "new": "`正在使用多个应用`",
+      "exp": 1
+    },
+    {
+      "old": "`Used multiple tools`",
+      "new": "`已使用多个工具`",
+      "exp": 1
+    },
+    {
+      "old": "`Using multiple tools`",
+      "new": "`正在使用多个工具`",
+      "exp": 1
+    },
+    {
+      "old": "`Waiting…`",
+      "new": "`正在等待…`",
+      "exp": 1
+    },
+    {
+      "old": "`Wait for the current response to finish.`",
+      "new": "`请等待当前回答完成。`",
+      "exp": 1
+    },
+    {
+      "old": "`Wait for the current revision to finish.`",
+      "new": "`请等待当前修改完成。`",
+      "exp": 1
+    },
+    {
+      "old": "`Dia couldn’t meaningfully match your voice. Try another revision.`",
+      "new": "`Dia 未能充分匹配你的表达风格，请尝试再次修改。`",
+      "exp": 1
+    },
+    {
+      "old": "`Dia didn’t return a revised draft. Try again.`",
+      "new": "`Dia 未返回修改后的草稿，请重试。`",
+      "exp": 1
+    },
+    {
+      "old": "`What would have made this suggestion better?`",
+      "new": "`这条建议可以如何改进？`",
+      "exp": 1
+    },
+    {
+      "old": "`Missing detail, wrong framing, or bad timing`",
+      "new": "`缺少细节、角度不对或时机不合适`",
+      "exp": 1
+    },
+    {
+      "old": "`What was off about this suggestion?`",
+      "new": "`这条建议有什么问题？`",
+      "exp": 1
+    },
+    {
+      "old": "`Wrong facts, not mine, already done, or bad timing`",
+      "new": "`事实有误、与我无关、已经完成或时机不合适`",
+      "exp": 1
+    },
+    {
+      "old": "`Sending…`",
+      "new": "`正在发送…`",
+      "exp": 1
+    },
+    {
+      "old": "`Adding…`",
+      "new": "`正在添加…`",
+      "exp": 1
+    },
+    {
+      "old": "`Add task`",
+      "new": "`添加任务`",
+      "exp": 1
+    },
+    {
+      "old": "`No meeting cards right now.`",
+      "new": "`暂无会议卡片。`",
+      "exp": 1
+    },
+    {
+      "old": "`Could not refresh suggestions. Try again.`",
+      "new": "`无法刷新建议，请重试。`",
+      "exp": 2
+    },
+    {
+      "old": "`Suggested by Dia`",
+      "new": "`Dia 推荐`",
+      "exp": 2
+    },
+    {
+      "old": ">Recommended<",
+      "new": ">推荐<",
+      "exp": 1
+    },
+    {
+      "old": ">Couldn’t submit. Try again.<",
+      "new": ">无法提交，请重试。<",
+      "exp": 1
+    },
+    {
+      "old": ">Back<",
+      "new": ">返回<",
+      "exp": 1
+    },
+    {
+      "old": ">Skip question<",
+      "new": ">跳过此问题<",
+      "exp": 1
+    },
+    {
+      "old": ">Skip all<",
+      "new": ">全部跳过<",
+      "exp": 1
+    },
+    {
+      "old": ">Next steps<",
+      "new": ">下一步<",
+      "exp": 1
+    },
+    {
+      "old": ">Key points<",
+      "new": ">要点<",
+      "exp": 1
+    },
+    {
+      "old": ">Be more concise<",
+      "new": ">更简洁<",
+      "exp": 1
+    },
+    {
+      "old": ">Use my voice<",
+      "new": ">使用我的表达风格<",
+      "exp": 1
+    },
+    {
+      "old": ">Revise<",
+      "new": ">修改<",
+      "exp": 1
+    },
+    {
+      "old": ">View all<",
+      "new": ">查看全部<",
+      "exp": 1
+    },
+    {
+      "old": ">Creating…<",
+      "new": ">正在创建…<",
+      "exp": 1
+    },
+    {
+      "old": ">Created<",
+      "new": ">已创建<",
+      "exp": 1
+    },
+    {
+      "old": ">If you want, I can turn this into:<",
+      "new": ">我可以将这些内容转换为：<",
+      "exp": 1
+    },
+    {
+      "old": ">View more<",
+      "new": ">查看更多<",
+      "exp": 1
+    },
+    {
+      "old": ">Sources will appear here as Dia finds them.<",
+      "new": ">Dia 找到的来源将显示在这里。<",
+      "exp": 1
+    },
+    {
+      "old": ">Outputs you create will appear here.<",
+      "new": ">你创建的成果将显示在这里。<",
+      "exp": 1
+    },
+    {
+      "old": ">A status will appear as the task takes shape.<",
+      "new": ">任务开始后，状态将显示在这里。<",
+      "exp": 1
+    },
+    {
+      "old": ">Status<",
+      "new": ">状态<",
+      "exp": 1
+    },
+    {
+      "old": ">Next action<",
+      "new": ">下一步操作<",
+      "exp": 1
+    },
+    {
+      "old": ">Activity<",
+      "new": ">活动<",
+      "exp": 1
+    },
+    {
+      "old": ">Press ↵ to add a task<",
+      "new": ">按 ↵ 添加任务<",
+      "exp": 1
+    },
+    {
+      "old": ">No tasks yet. Add one above.<",
+      "new": ">暂无任务，可在上方添加。<",
+      "exp": 1
+    },
+    {
+      "old": ">Tasks<",
+      "new": ">任务<",
+      "exp": 1
+    },
+    {
+      "old": ">Add task<",
+      "new": ">添加任务<",
+      "exp": 1
+    },
+    {
+      "old": ">Dismiss<",
+      "new": ">忽略<",
+      "exp": 4
+    },
+    {
+      "old": ">Thanks — this helps us make better suggestions.<",
+      "new": ">感谢反馈，这有助于我们改进建议。<",
+      "exp": 1
+    },
+    {
+      "old": ">Couldn’t send that. Try again.<",
+      "new": ">无法发送，请重试。<",
+      "exp": 1
+    },
+    {
+      "old": ">↵ to send · Esc to skip<",
+      "new": ">↵ 发送 · Esc 跳过<",
+      "exp": 1
+    },
+    {
+      "old": ">Refresh<",
+      "new": ">刷新<",
+      "exp": 1
+    },
+    {
+      "old": ">No suggestions right now.<",
+      "new": ">暂无建议。<",
+      "exp": 1
+    },
+    {
+      "old": ">Workstream Tasks<",
+      "new": ">工作流任务<",
+      "exp": 1
+    },
+    {
+      "old": ">No communications right now.<",
+      "new": ">暂无沟通任务。<",
+      "exp": 1
+    },
+    {
+      "old": ">Communication Tasks<",
+      "new": ">沟通任务<",
+      "exp": 1
+    },
+    {
+      "old": ">Delete<",
+      "new": ">删除<",
+      "exp": 1
+    },
+    {
+      "old": "`Message Dia…`",
+      "new": "`向 Dia 发送消息…`",
+      "exp": 2
+    },
+    {
+      "old": "`Could not send message`",
+      "new": "`无法发送消息`",
+      "exp": 1
+    },
+    {
+      "old": "`Couldn’t restore chat`",
+      "new": "`无法恢复对话`",
+      "exp": 1
+    },
+    {
+      "old": "`Meeting recap`",
+      "new": "`会议回顾`",
+      "exp": 1
+    },
+    {
+      "old": "`Meeting prep`",
+      "new": "`会前准备`",
+      "exp": 1
+    },
+    {
+      "old": "`Preparing your meeting recap…`",
+      "new": "`正在准备会议回顾…`",
+      "exp": 1
+    },
+    {
+      "old": "`Preparing your meeting prep…`",
+      "new": "`正在准备会前资料…`",
+      "exp": 1
+    },
+    {
+      "old": "`Compare selected`",
+      "new": "`比较所选项`",
+      "exp": 1
+    },
+    {
+      "old": "`Explore this option`",
+      "new": "`深入了解此选项`",
+      "exp": 1
+    },
+    {
+      "old": "`Selected view`",
+      "new": "`所选视图`",
+      "exp": 1
+    },
+    {
+      "old": "`Selected quadrant`",
+      "new": "`所选象限`",
+      "exp": 1
+    },
+    {
+      "old": "`Go deeper`",
+      "new": "`深入探讨`",
+      "exp": 3
+    },
+    {
+      "old": "`Direction to test`",
+      "new": "`待验证的方向`",
+      "exp": 1
+    },
+    {
+      "old": "`Stress-test this direction`",
+      "new": "`检验这一方向的可靠性`",
+      "exp": 1
+    },
+    {
+      "old": "`What to notice`",
+      "new": "`关注要点`",
+      "exp": 1
+    },
+    {
+      "old": "`Couldn’t save your changes. Try again.`",
+      "new": "`无法保存修改，请重试。`",
+      "exp": 1
+    },
+    {
+      "old": "`Couldn’t revise this draft. Try again.`",
+      "new": "`无法修改草稿，请重试。`",
+      "exp": 2
+    },
+    {
+      "old": "`Task is no longer available.`",
+      "new": "`此任务已不可用。`",
+      "exp": 1
+    },
+    {
+      "old": "`Error starting chat.`",
+      "new": "`启动对话时出错。`",
+      "exp": 1
+    },
+    {
+      "old": "`Suggested recently`",
+      "new": "`最近推荐`",
+      "exp": 1
+    },
+    {
+      "old": ">Select a criterion to compare, or a direction to continue.<",
+      "new": ">选择比较标准，或选择一个方向继续。<",
+      "exp": 1
+    },
+    {
+      "old": ">Direction to shape<",
+      "new": ">待完善的方向<",
+      "exp": 1
+    },
+    {
+      "old": ">Direction being tested<",
+      "new": ">正在验证的方向<",
+      "exp": 1
+    },
+    {
+      "old": ">Think through<",
+      "new": ">深入思考<",
+      "exp": 1
+    },
+    {
+      "old": ">Next:<",
+      "new": ">下一步：<",
+      "exp": 1
+    },
+    {
+      "old": ">+ Custom<",
+      "new": ">+ 自定义<",
+      "exp": 1
+    },
+    {
+      "old": ">To:<",
+      "new": ">收件人：<",
+      "exp": 1
+    },
+    {
+      "old": ">Couldn't build this think-through card.<",
+      "new": ">无法生成这张思考卡片。<",
+      "exp": 1
+    },
+    {
+      "old": ">Outputs <",
+      "new": ">成果 <",
+      "exp": 1
+    },
+    {
+      "old": ">Work on this <",
+      "new": ">处理此任务 <",
+      "exp": 1
+    },
+    {
+      "old": "`Searched memory`",
+      "new": "`已搜索记忆`",
+      "exp": 2
+    },
+    {
+      "old": "`Searching memory`",
+      "new": "`正在搜索记忆`",
+      "exp": 1
+    },
+    {
+      "old": "`Your meeting prep is ready`",
+      "new": "`会前资料已准备好`",
+      "exp": 1
+    },
+    {
+      "old": "`Your meeting recap is ready`",
+      "new": "`会议回顾已准备好`",
+      "exp": 1
+    },
+    {
+      "old": "`Task Dashboard`",
+      "new": "`任务面板`",
+      "exp": 1
+    },
+    {
+      "old": "`New Task`",
+      "new": "`新建任务`",
+      "exp": 1
+    }
+  ],
+  "C_native": []
+}

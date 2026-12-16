@@ -1,0 +1,562 @@
+{
+  "format": 1,
+  "version": "1.55.1",
+  "build": "89833",
+  "resource_root": "Contents/Resources/web-chat-resources/dist",
+  "files": [
+    {
+      "path": "app/immutable/chunks/BrLFibk7.js",
+      "sha256": "04d428ed11fca9efb2e006871ab880bf1bc0f90508b4c624b527f585c759b0ca",
+      "patched_sha256": "c6191d104f1d8d088f9f2a9be3c9d3e515ecabe45e250b2705d891fc00342c80",
+      "changes": [
+        {
+          "old": "`Stop`",
+          "new": "`停止`",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "app/immutable/nodes/4.BdEmGkhD.js",
+      "sha256": "54bee3281ca8e80dc787cfe569d1e38b3181ce6fbdbbf5e5e090412c7d3bdc3b",
+      "patched_sha256": "376bce6182d37c9336749eefdf6a10bb412b6c853033e025b0f78742e9c0ef26",
+      "changes": [
+        {
+          "old": "`Copy`",
+          "new": "`复制`",
+          "count": 5
+        },
+        {
+          "old": "`Copied`",
+          "new": "`已复制`",
+          "count": 7
+        },
+        {
+          "old": "`Searched tabs`",
+          "new": "`已搜索标签页`",
+          "count": 1
+        },
+        {
+          "old": "`Searched the web`",
+          "new": "`已搜索网页`",
+          "count": 1
+        },
+        {
+          "old": "`Show less`",
+          "new": "`收起`",
+          "count": 1
+        },
+        {
+          "old": ">Cancel<",
+          "new": ">取消<",
+          "count": 2
+        },
+        {
+          "old": ">Sources<",
+          "new": ">来源<",
+          "count": 1
+        },
+        {
+          "old": "`Web page`",
+          "new": "`网页`",
+          "count": 2
+        },
+        {
+          "old": "`Report Error`",
+          "new": "`报告错误`",
+          "count": 1
+        },
+        {
+          "old": "`Try Again`",
+          "new": "`重试`",
+          "count": 1
+        },
+        {
+          "old": "`Send Message Again`",
+          "new": "`重新发送消息`",
+          "count": 1
+        },
+        {
+          "old": "`Retry Without Attachment`",
+          "new": "`移除附件后重试`",
+          "count": 1
+        },
+        {
+          "old": "`New Chat`",
+          "new": "`新建对话`",
+          "count": 1
+        },
+        {
+          "old": "`Edit Message`",
+          "new": "`编辑消息`",
+          "count": 1
+        },
+        {
+          "old": "`Contact Support`",
+          "new": "`联系支持`",
+          "count": 1
+        },
+        {
+          "old": "`Something went wrong.`",
+          "new": "`出现了问题。`",
+          "count": 1
+        },
+        {
+          "old": "`Show details`",
+          "new": "`显示详情`",
+          "count": 1
+        },
+        {
+          "old": "`Hide details`",
+          "new": "`隐藏详情`",
+          "count": 1
+        },
+        {
+          "old": ">Send<",
+          "new": ">发送<",
+          "count": 1
+        },
+        {
+          "old": "`Slack member`",
+          "new": "`Slack 成员`",
+          "count": 1
+        },
+        {
+          "old": "`Search Google`",
+          "new": "`搜索 Google`",
+          "count": 2
+        },
+        {
+          "old": "`Gathered context`",
+          "new": "`已收集相关信息`",
+          "count": 1
+        },
+        {
+          "old": "`Copy was not confirmed`",
+          "new": "`未能确认复制成功`",
+          "count": 1
+        },
+        {
+          "old": "`Collapse message`",
+          "new": "`折叠消息`",
+          "count": 1
+        },
+        {
+          "old": "`Expand message`",
+          "new": "`展开消息`",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "app/immutable/chunks/CB-wvPHE.js",
+      "sha256": "354652d63b25652410c7701eaf55c6e387f275bdf1bfdb42cce8b95c0f953aba",
+      "patched_sha256": "0b7996f55dcbfc1651e6f1cade600a136861815fe93f0d85164b0f2c6c268df1",
+      "changes": [
+        {
+          "old": "`Checked availability`",
+          "new": "`已检查空闲时间`",
+          "count": 1
+        },
+        {
+          "old": "`Checking availability`",
+          "new": "`正在检查空闲时间`",
+          "count": 1
+        },
+        {
+          "old": "`Calculating`",
+          "new": "`正在计算`",
+          "count": 1
+        },
+        {
+          "old": "`Looking up person`",
+          "new": "`正在查找联系人`",
+          "count": 1
+        },
+        {
+          "old": "`Finding recent people`",
+          "new": "`正在查找最近联系人`",
+          "count": 1
+        },
+        {
+          "old": "`Creating artifact`",
+          "new": "`正在创建作品`",
+          "count": 1
+        },
+        {
+          "old": "`Searching the web`",
+          "new": "`正在搜索网页`",
+          "count": 1
+        },
+        {
+          "old": "`Searching Notion`",
+          "new": "`正在搜索 Notion`",
+          "count": 2
+        },
+        {
+          "old": "`Searched Notion`",
+          "new": "`已搜索 Notion`",
+          "count": 2
+        },
+        {
+          "old": "`Fetching Notion page`",
+          "new": "`正在读取 Notion 页面`",
+          "count": 1
+        },
+        {
+          "old": "`Fetched Notion page`",
+          "new": "`已读取 Notion 页面`",
+          "count": 1
+        },
+        {
+          "old": "`Fetch Page`",
+          "new": "`读取页面`",
+          "count": 1
+        },
+        {
+          "old": "`Creating Notion pages`",
+          "new": "`正在创建 Notion 页面`",
+          "count": 1
+        },
+        {
+          "old": "`Created Notion pages`",
+          "new": "`已创建 Notion 页面`",
+          "count": 1
+        },
+        {
+          "old": "`Create Pages`",
+          "new": "`创建页面`",
+          "count": 1
+        },
+        {
+          "old": "`Updating Notion page`",
+          "new": "`正在更新 Notion 页面`",
+          "count": 1
+        },
+        {
+          "old": "`Updated Notion page`",
+          "new": "`已更新 Notion 页面`",
+          "count": 1
+        },
+        {
+          "old": "`Update Page`",
+          "new": "`更新页面`",
+          "count": 1
+        },
+        {
+          "old": "`Duplicating Notion page`",
+          "new": "`正在复制 Notion 页面`",
+          "count": 1
+        },
+        {
+          "old": "`Duplicated Notion page`",
+          "new": "`已复制 Notion 页面`",
+          "count": 1
+        },
+        {
+          "old": "`Duplicate Page`",
+          "new": "`复制页面`",
+          "count": 1
+        },
+        {
+          "old": "`Creating Notion database`",
+          "new": "`正在创建 Notion 数据库`",
+          "count": 1
+        },
+        {
+          "old": "`Created Notion database`",
+          "new": "`已创建 Notion 数据库`",
+          "count": 1
+        },
+        {
+          "old": "`Create Database`",
+          "new": "`创建数据库`",
+          "count": 1
+        },
+        {
+          "old": "`Updating Notion data source`",
+          "new": "`正在更新 Notion 数据源`",
+          "count": 1
+        },
+        {
+          "old": "`Updated Notion data source`",
+          "new": "`已更新 Notion 数据源`",
+          "count": 1
+        },
+        {
+          "old": "`Update Data Source`",
+          "new": "`更新数据源`",
+          "count": 1
+        },
+        {
+          "old": "`Adding Notion comment`",
+          "new": "`正在添加 Notion 评论`",
+          "count": 1
+        },
+        {
+          "old": "`Added Notion comment`",
+          "new": "`已添加 Notion 评论`",
+          "count": 1
+        },
+        {
+          "old": "`Add Comment`",
+          "new": "`添加评论`",
+          "count": 1
+        },
+        {
+          "old": "`Getting Notion comments`",
+          "new": "`正在读取 Notion 评论`",
+          "count": 1
+        },
+        {
+          "old": "`Got Notion comments`",
+          "new": "`已读取 Notion 评论`",
+          "count": 1
+        },
+        {
+          "old": "`Get Comments`",
+          "new": "`读取评论`",
+          "count": 1
+        },
+        {
+          "old": "`Getting Notion teams`",
+          "new": "`正在读取 Notion 团队`",
+          "count": 1
+        },
+        {
+          "old": "`Got Notion teams`",
+          "new": "`已读取 Notion 团队`",
+          "count": 1
+        },
+        {
+          "old": "`Get Teams`",
+          "new": "`读取团队`",
+          "count": 1
+        },
+        {
+          "old": "`Getting Notion users`",
+          "new": "`正在读取 Notion 用户`",
+          "count": 1
+        },
+        {
+          "old": "`Got Notion users`",
+          "new": "`已读取 Notion 用户`",
+          "count": 1
+        },
+        {
+          "old": "`Get Users`",
+          "new": "`读取用户`",
+          "count": 1
+        },
+        {
+          "old": "`Moving Notion pages`",
+          "new": "`正在移动 Notion 页面`",
+          "count": 1
+        },
+        {
+          "old": "`Moved Notion pages`",
+          "new": "`已移动 Notion 页面`",
+          "count": 1
+        },
+        {
+          "old": "`Move Pages`",
+          "new": "`移动页面`",
+          "count": 1
+        },
+        {
+          "old": "`Allowed action`",
+          "new": "`已允许操作`",
+          "count": 1
+        },
+        {
+          "old": "`Always-allowed action`",
+          "new": "`已始终允许此操作`",
+          "count": 1
+        },
+        {
+          "old": "`Denied action`",
+          "new": "`已拒绝操作`",
+          "count": 1
+        },
+        {
+          "old": "`Reading tabs`",
+          "new": "`正在读取标签页`",
+          "count": 1
+        },
+        {
+          "old": "`Read tabs`",
+          "new": "`已读取标签页`",
+          "count": 1
+        },
+        {
+          "old": "`Opening tabs`",
+          "new": "`正在打开标签页`",
+          "count": 1
+        },
+        {
+          "old": "`Opened tabs`",
+          "new": "`已打开标签页`",
+          "count": 1
+        },
+        {
+          "old": "`Closing tabs`",
+          "new": "`正在关闭标签页`",
+          "count": 1
+        },
+        {
+          "old": "`Closed tabs`",
+          "new": "`已关闭标签页`",
+          "count": 1
+        },
+        {
+          "old": "`Working with tabs`",
+          "new": "`正在处理标签页`",
+          "count": 1
+        },
+        {
+          "old": "`Using language model`",
+          "new": "`正在调用语言模型`",
+          "count": 1
+        },
+        {
+          "old": "`Checking calendar`",
+          "new": "`正在检查日历`",
+          "count": 1
+        },
+        {
+          "old": "`Checked calendar`",
+          "new": "`已检查日历`",
+          "count": 1
+        },
+        {
+          "old": "`Reading calendar`",
+          "new": "`正在读取日历`",
+          "count": 1
+        },
+        {
+          "old": "`Read calendar`",
+          "new": "`已读取日历`",
+          "count": 1
+        },
+        {
+          "old": "`Searching email`",
+          "new": "`正在搜索邮件`",
+          "count": 1
+        },
+        {
+          "old": "`Searched email`",
+          "new": "`已搜索邮件`",
+          "count": 1
+        },
+        {
+          "old": "`Searching Slack`",
+          "new": "`正在搜索 Slack`",
+          "count": 1
+        },
+        {
+          "old": "`Searched Slack`",
+          "new": "`已搜索 Slack`",
+          "count": 1
+        },
+        {
+          "old": "`Searching Google Drive`",
+          "new": "`正在搜索 Google Drive`",
+          "count": 1
+        },
+        {
+          "old": "`Searched Google Drive`",
+          "new": "`已搜索 Google Drive`",
+          "count": 1
+        },
+        {
+          "old": "`Searching SharePoint`",
+          "new": "`正在搜索 SharePoint`",
+          "count": 1
+        },
+        {
+          "old": "`Searched SharePoint`",
+          "new": "`已搜索 SharePoint`",
+          "count": 1
+        },
+        {
+          "old": "`Searching Figma`",
+          "new": "`正在搜索 Figma`",
+          "count": 1
+        },
+        {
+          "old": "`Searched Figma`",
+          "new": "`已搜索 Figma`",
+          "count": 1
+        },
+        {
+          "old": "`Searching Canva`",
+          "new": "`正在搜索 Canva`",
+          "count": 1
+        },
+        {
+          "old": "`Searched Canva`",
+          "new": "`已搜索 Canva`",
+          "count": 1
+        },
+        {
+          "old": "`Using Salesforce`",
+          "new": "`正在使用 Salesforce`",
+          "count": 1
+        },
+        {
+          "old": "`Used Salesforce`",
+          "new": "`已使用 Salesforce`",
+          "count": 1
+        },
+        {
+          "old": "`Reading web pages`",
+          "new": "`正在读取网页`",
+          "count": 1
+        },
+        {
+          "old": "`Read web pages`",
+          "new": "`已读取网页`",
+          "count": 1
+        },
+        {
+          "old": "`Filling in`",
+          "new": "`正在填写`",
+          "count": 1
+        },
+        {
+          "old": "`Reading saved results`",
+          "new": "`正在读取已保存的结果`",
+          "count": 1
+        },
+        {
+          "old": "`Read saved results`",
+          "new": "`已读取已保存的结果`",
+          "count": 1
+        },
+        {
+          "old": "`Asking a question`",
+          "new": "`正在提问`",
+          "count": 1
+        },
+        {
+          "old": "`Asked a question`",
+          "new": "`已提问`",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "index.html",
+      "sha256": "cdaa9e9d96a35fa640d7a8648e400c949d16b2b8176ccafe73bf336c3eddfc52",
+      "patched_sha256": "d60c77f646925e9c5696d0af61cb3e57fde93c22206c6170fedefb63544d69dd",
+      "changes": [
+        {
+          "old": "<html lang=\"en\">",
+          "new": "<html lang=\"zh-CN\">",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "_note": "草稿(自洽版): 仅覆盖1.55.1中仍存在的文案; 已按新文件实际出现次数重算count, patched_sha256自洽。126条消失文案未纳入。安装前仍需重编译并验证原生 dylib。"
+}
