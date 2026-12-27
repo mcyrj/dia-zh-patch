@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "1.62.0",
-  "build": "93607",
+  "version": "1.63.0",
+  "build": "94068",
   "resource_root": "Contents/Resources/web-chat-resources/dist",
   "files": [
     {
@@ -17,9 +17,9 @@
       ]
     },
     {
-      "path": "app/immutable/nodes/7.DyMUdYLZ.js",
-      "sha256": "ba9d744b331a67b4ede432bf981d72964faf8a149381d368cf445e511d871c80",
-      "patched_sha256": "270f811282a9c64f0b0c111ba5da96020fc204d3eb6e8ab24ee19aa7de0ab9b1",
+      "path": "app/immutable/nodes/7.BpSJIV6H.js",
+      "sha256": "9b0213860a682e8e5465dd6e3c6058e96e8ec7f29d610c63e7addd2ce0f5b1fa",
+      "patched_sha256": "f5cf8940aff089ec60883481de886f76ea559286dadb6fe520b0ed1148fd6c5f",
       "changes": [
         {
           "old": "`Stop`",
@@ -54,7 +54,7 @@
         {
           "old": "`Try Again`",
           "new": "`重试`",
-          "count": 2
+          "count": 3
         },
         {
           "old": "`Send Message Again`",
@@ -566,9 +566,9 @@
       ]
     },
     {
-      "path": "app/immutable/nodes/5.CqaWcyT5.js",
-      "sha256": "6330e9335779537fdefa7c26397b681f6c777cca90b3176c8c7a6daf84bdeb2c",
-      "patched_sha256": "aa73514b27785c7ce86ce214f2bb8d66be4107e988669a45856cd4c4d28ca71f",
+      "path": "app/immutable/nodes/5.lKRGKbBi.js",
+      "sha256": "6626baa6191e197ef48609554ecd9186e47f849d97ffae8c78dc8215bb9e14f6",
+      "patched_sha256": "8f059a3dbcb6758ad02335e5a55b4a2c518b0fd6ab807f90579e35a52595c66a",
       "changes": [
         {
           "old": ">Cancel<",
@@ -599,8 +599,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "c95db90e8214d2fe335771658bfc73048e74ee82bc9580d3f9bc0b03074b25e2",
-      "patched_sha256": "ba4de729c997e85d112f94b514036824004265b84d09ed7bcd897320ebe32fa7",
+      "sha256": "85047b200a496029ec3cf00e736be0177e7969db3a63b18b6bc162487f7db14c",
+      "patched_sha256": "62316b1c01aa2be3e9ef7b7cb41290a404ffcb4804f3dbf6d3ea466c86d35741",
       "changes": [
         {
           "old": "<html lang=\"en\">",
@@ -610,9 +610,9 @@
       ]
     },
     {
-      "path": "app/immutable/nodes/4.BZ1QpVKb.js",
-      "sha256": "2a5a451c4e067bc118a9046f76722155fde74972c63255d0f11d1054b2fcb326",
-      "patched_sha256": "7bc8afc425d8409412a31372164c819efdcc67b1bb7b991f5bbaef8699736a62",
+      "path": "app/immutable/nodes/4.C8g4HokN.js",
+      "sha256": "98b9bcb39f85a9b745a52b01c6f394b3cb7e91ea4fa504e92af198988edc34b7",
+      "patched_sha256": "32db43e392a55c5bec1a02ba0a7887f1da5d5f3598a275fbd0efdd9f21685f10",
       "changes": [
         {
           "old": "`Getting to know your work`",
@@ -672,9 +672,9 @@
       ]
     },
     {
-      "path": "app/immutable/nodes/6.Cq8Rlr-A.js",
-      "sha256": "ffef14515a8d13b7c82afae3859ad09802b9f4e52b185d5d936c37b64f6d6406",
-      "patched_sha256": "4f83928607c2efd9988dfcebe3a4a30ff7a7fdd711cde0aab192b3cbdf9f9768",
+      "path": "app/immutable/nodes/6.IZKlWm-A.js",
+      "sha256": "4bcf5f335ce2db8c2c4c4aaeb70f54394f8adcf0def8c300e4c22e27b94e62c6",
+      "patched_sha256": "739e86a9aa9f0da10a0f21a69070d6d778bc17af467d8b62dc9ad52064a6cd03",
       "changes": [
         {
           "old": "`Scheduled tasks`",

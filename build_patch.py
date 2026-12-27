@@ -12,6 +12,15 @@ def run(*args):
  if r.returncode:raise RuntimeError(r.stderr or r.stdout)
  return r.stdout
 
+def strings_dictionary(path):
+ return json.loads(run('/usr/bin/plutil','-convert','json','-o','-',str(path)))
+
+def strings_bytes(values):
+ lines=[]
+ for key,value in values.items():
+  lines.append(f'{json.dumps(key,ensure_ascii=False)} = {json.dumps(value,ensure_ascii=False)};')
+ return ('\n'.join(lines)+'\n').encode()
+
 def build(output, source=SOURCE):
  SOURCE=Path(source)
  if output.exists():raise ValueError('目标已存在；不覆盖现有应用。')
@@ -46,13 +55,15 @@ def build(output, source=SOURCE):
   shutil.copy2(BASE/'DiaZhTranslations.json',app/'Contents/Resources/DiaZhTranslations.json')
   binary_change=add_dylib(app/'Contents/MacOS/Dia','@executable_path/../Frameworks/DiaLocalization.dylib')
   add_dylib(app/'Contents/MacOS/Dia','@executable_path/../Frameworks/DiaZhSwiftUI.dylib')
-  native=(BASE/'Localizable.strings').read_bytes()
   bundles=[app]+[p for p in (app/'Contents/Resources').glob('*.bundle') if p.name.startswith(('BoostBrowser_','ARCUI_','ARC_About','ARC_Window','ARC_Picture'))]
+  native_values=strings_dictionary(BASE/'Localizable.strings')
   for bundle in bundles:
    for lang in ['en','zh-Hans']:
     target=bundle/'Contents/Resources'/f'{lang}.lproj/Localizable.strings'
-    if target.exists():raise ValueError('目标语言表已存在，不覆盖。')
-    target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(native)
+    target.parent.mkdir(parents=True,exist_ok=True)
+    values=strings_dictionary(target) if target.exists() else {}
+    values.update(native_values)
+    target.write_bytes(strings_bytes(values))
   # Keep Info.plist byte-for-byte: identity, profile location, Dock and updater.
   # Official provisioning and team-only entitlements cannot be claimed by a local build.
   provision=app/'Contents/embedded.provisionprofile'
