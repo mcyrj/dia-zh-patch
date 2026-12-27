@@ -24,6 +24,7 @@ static void recordMissing(NSString *text) {
 static NSDictionary<NSString *, NSString *> *skillDisplayTranslations;
 static BOOL isScopedLabel(NSTextField *field) {
     if (field.isEditable || field.isSelectable) return NO;
+    if ([field.window.identifier isEqualToString:@"preferencesWindow"]) return YES;
     for (NSResponder *view = field; view; view = view.nextResponder) {
         NSString *name = NSStringFromClass(view.class);
         if ([name hasPrefix:@"Preferences."] || [name hasPrefix:@"SkillsSharedUI."] || [name hasPrefix:@"Spaces."] || [name hasPrefix:@"Dialogs."])
